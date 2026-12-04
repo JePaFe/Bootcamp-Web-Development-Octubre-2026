@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carteleta de Talleres</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <h2>Talleres de hoy</h2>
+
+        <ul id="talleres">
+          <li class="taller destacado" data-modalidad="virtual">HTML</li>
+          <li class="taller" data-modalidad="presencial">CSS</li>
+          <li class="taller" data-modalidad="virtual">JavaScript</li>
+          <li class="taller" data-modalidad="presencial">Git</li>
+        </ul>
+
+        <a id="enlace-inscripcion" href="#inscripcion-presencial"
+          >Inscripción presencial</a
+        >
+
+        <button id="boton-reserva" type="button" disabled>
+          Reservar plaza
+        </button>
+
+        <p id="resumen-talleres"></p>
+      </section>
+
+      <section id="inscripcion-virtual">
+        <h2>Inscripción virtual</h2>
+        <p>La inscripción se realiza en línea.</p>
+      </section>
+
+      <section id="inscripcion-presencial">
+        <h2>Inscripción presencial</h2>
+        <p>La inscripción se realiza en recepción.</p>
+      </section>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+.destacado {
+  font-weight: bold;
+  color: orange;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  min-height: 200vh;
+}
